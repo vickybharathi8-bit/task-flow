@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "task-flow-gateway",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+  "services": [
+    {
+      "binding": "FRONTEND",
+      "service": "task-flow"
+    },
+    {
+      "binding": "API",
+      "service": "task-flow-api"
+    }
+  ]
+}
